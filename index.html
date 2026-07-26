@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Aniversário, Yasmin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-layer">
+    <div class="stars"></div>
+    <div class="stars small"></div>
+    <div class="aurora"></div>
+    <div class="meteors"></div>
+    <div class="particle-trail"></div>
+  </div>
+
+  <div class="page-shell">
+    <header class="hero section" id="home">
+      <div class="hero-content glass-card">
+        <div class="hero-text">
+          <div class="label">💙 Abertura</div>
+          <div class="name-letters" id="nameLetters"></div>
+          <p class="hero-quote">"Algumas pessoas entram na nossa vida por acaso... mas existem aquelas que fazem parecer que o destino sempre soube o caminho."</p>
+          <button class="btn btn-primary" id="openLetter">Entrar na nossa história ✨</button>
+        </div>
+      </div>
+      <div class="hero-meta glass-card">
+        <p class="meta-title">Um céu estrelado para um momento especial</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="section glass-card" id="story">
+        <div class="section-header">
+          <span>📖 História</span>
+          <h2>Uma jornada leve, sem datas inventadas</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card card-appear">
+            <span>✨ O acaso</span>
+            <p>"Eu nunca imaginei que conhecer alguém pudesse mudar tanto os meus dias."</p>
+          </article>
+          <article class="story-card card-appear delay-1">
+            <span>🌙 Você</span>
+            <p>"A Yasmin é uma das pessoas mais incríveis que já conheci. Existe um equilíbrio raro nela: consegue ser extremamente carinhosa e, ao mesmo tempo, guarda uma timidez que a torna ainda mais especial."</p>
+          </article>
+          <article class="story-card card-appear delay-2">
+            <span>👀 Seus olhos</span>
+            <p>"Os seus olhos castanhos são, sem dúvida, os mais lindos que eu já vi. É como se eles conseguissem transmitir paz sem dizer uma única palavra."</p>
+          </article>
+          <article class="story-card card-appear delay-3">
+            <span>🍂 Seus cabelos</span>
+            <p>"Os seus cabelos ruivos, longos e delicados, lembram os de uma princesa. E o perfume que eles carregam é daqueles que ficam na memória muito depois que o momento acaba."</p>
+          </article>
+          <article class="story-card card-appear delay-4">
+            <span>🐱 Seu coração</span>
+            <p>"O carinho que você demonstra pelas crianças e o amor que sente pelos gatos mostram exatamente quem você é: alguém de coração enorme."</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section glass-card" id="music">
+        <div class="section-header">
+          <span>🎵 A trilha sonora</span>
+          <h2>Wildest Dreams</h2>
+        </div>
+        <div class="music-panel">
+          <p>"Essa música sempre vai me lembrar de você."</p>
+          <div class="music-actions">
+            <a href="https://open.spotify.com/search/Wildest%20Dreams" target="_blank" rel="noreferrer" class="btn btn-secondary">Abrir no Spotify</a>
+            <a href="https://www.youtube.com/results?search_query=Wildest+Dreams" target="_blank" rel="noreferrer" class="btn btn-secondary">Ver no YouTube</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section glass-card" id="memories">
+        <div class="section-header">
+          <span>⭐ Galáxia de lembranças</span>
+          <h2>Nossos pequenos detalhes</h2>
+        </div>
+        <div class="memory-grid">
+          <article class="memory-card card-float">💙 Seu sorriso</article>
+          <article class="memory-card card-float delay-1">🧡 Seu jeito tímido</article>
+          <article class="memory-card card-float delay-2">🤎 Seus olhos</article>
+          <article class="memory-card card-float delay-3">❤️ Seu cabelo</article>
+          <article class="memory-card card-float delay-4">💛 Seu perfume</article>
+          <article class="memory-card card-float delay-5">💜 Sua personalidade</article>
+        </div>
+      </section>
+
+      <section class="section glass-card" id="gallery">
+        <div class="section-header">
+          <span>📸 Galeria</span>
+          <h2>Fotos para lembrar de nós</h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-card"><span>Em breve</span></div>
+          <div class="gallery-card"><span>Em breve</span></div>
+          <div class="gallery-card"><span>Em breve</span></div>
+        </div>
+      </section>
+
+      <section class="section glass-card" id="counter">
+        <div class="section-header">
+          <span>⏳ Contador</span>
+          <h2>Quantos dias vocês se conhecem</h2>
+        </div>
+        <div class="counter-panel">
+          <div class="counter-value" id="dayCount">—</div>
+          <p class="counter-text" id="counterText">Conte os dias juntos depois que você me disser a data.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="phrase-box" id="phraseBox"></div>
+
+  <div class="modal-overlay hidden" id="modalOverlay">
+    <div class="modal-card glass-card">
+      <button class="close-modal" id="closeModal">×</button>
+      <div class="modal-title">Existe mais uma coisa...</div>
+      <div class="modal-content">
+        <p>Yasmin,</p>
+        <p>Desde que você apareceu, meus dias ficaram diferentes. Ainda estamos nos conhecendo, mas, mesmo assim, você conseguiu despertar em mim uma vontade enorme de estar ao seu lado.</p>
+        <p>O seu jeito carinhoso, a sua timidez, os seus olhos castanhos, o seu cabelo ruivo e longo, o amor que você demonstra pelas crianças e pelos gatos... tudo isso faz de você uma pessoa única.</p>
+        <p>Não quero apressar o tempo nem criar expectativas impossíveis. Quero apenas continuar descobrindo quem você é, viver novos momentos ao seu lado e, quem sabe, construir uma linda história juntos.</p>
+        <p>Independentemente do que o futuro reserve, queria que você soubesse que conhecer você foi uma das melhores coisas que aconteceram comigo.</p>
+        <p>Com carinho,</p>
+        <p><strong>João Paulo ❤️</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
